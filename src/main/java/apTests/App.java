@@ -13,6 +13,15 @@ public class App {
         //TODO: call your test case functions one after other here
 
         tests.testCase01();
+        Thread.sleep(10000);
+        tests.testCase02();
+        Thread.sleep(10000);
+        tests.testCase03();
+        Thread.sleep(10000);
+        tests.testCase04();
+        Thread.sleep(10000);
+        tests.testCase05();
+        Thread.sleep(10000);
 
         //END Tests
 
